@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Feedback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #f77a7e, #fad0c4);
+            color: #333;
+        }
+
+        .navbar {
+            background: #ff6f61;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 10px 20px;
+            margin: 0 10px;
+            display: inline-block;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            text-align: left;
+        }
+        textarea, input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 107%;
+            padding: 10px;
+            background: #e06b50;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #3a94e2;
+        }
+        .message {
+            display: none;
+            color: green;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .outer{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 80vh;
+            margin: 0;
+        }
+        footer {
+            background: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+    <script>
+        function submitFeedback(event) {
+            event.preventDefault();
+            document.getElementById('feedbackMessage').style.display = 'block';
+        }
+    </script>
+</head>
+<body>
+    <div class="navbar">
+        <a href="INDEX.HTML">Home</a>
+        <a href="HEALTHY FOODS.HTML">Healthy Foods</a>
+        <a href="MEAL PLANS.HTML">Meal Plans</a>
+        <a href="GALLERY.HTML">Gallery</a>
+        <a href="REGISTER.HTML">Register/sign up</a>
+        <a href="FEEDBACK.HTML">Feedback</a>
+    </div>
+    <div class="outer">
+    <div class="container">
+        <h2>User Feedback</h2>
+        <form onsubmit="submitFeedback(event)">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="feedback">Your Feedback</label>
+            <textarea id="feedback" name="feedback" rows="4" required></textarea>
+            
+            <button type="submit">Submit</button>
+        </form>
+        <p id="feedbackMessage" class="message">Thank you for your feedback! Your response has been submitted successfully.</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Healthy Eating Guide | Designed for a Better Lifestyle</p>
+</footer>
+</body>
+</html>

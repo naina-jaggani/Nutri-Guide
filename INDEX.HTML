@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Eating Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #f77a7e, #fad0c4);
+            color: #333;
+        }
+        .navbar {
+            background: #ff6f61;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 10px 20px;
+            margin: 0 10px;
+            display: inline-block;
+        }
+
+        .navbar a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: white;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Nutrition Facts */
+        .nutrition {
+            background: #fff3e0;
+            padding: 30px;
+            border-radius: 10px;
+            width: 95%;
+            margin: auto;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nutrition h2 {
+            color: #ff6f61;
+        }
+
+        .nutrition ul {
+            text-align: left;
+            list-style: none;
+            padding: 0;
+        }
+
+        .nutrition ul li {
+            padding: 5px 0;
+            font-size: 18px;
+        }
+
+        /* Superfoods Section */
+        .superfoods {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        /* Footer */
+        footer {
+            background: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .container {
+            text-align: center;
+            padding: 50px;
+        }
+        .section {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        a {
+            text-decoration: none; 
+            color: #e41603; 
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="INDEX.HTML">Home</a>
+        <a href="HEALTHY FOODS.HTML">Healthy Foods</a>
+        <a href="MEAL PLANS.HTML">Meal Plans</a>
+        <a href="GALLERY.HTML">Gallery</a>
+        <a href="REGISTER.HTML">Register/sign up</a>
+        <a href="FEEDBACK.HTML">Feedback</a>
+    </div>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Welcome to the Healthy Eating Guide 🥗</h1>
+        <p>Eat well, live better! Discover nutrition facts, healthy foods, and meal plans.</p>
+    </div>
+
+    <!-- Nutrition Facts & Tips Section -->
+    <div class="section nutrition">
+        <h2>📊 Nutrition Facts & Healthy Eating Tips</h2>
+        <ul>
+            <li>✅ Eat a variety of foods for balanced nutrition.</li>
+            <li>✅ Include plenty of fruits and vegetables in your diet.</li>
+            <li>✅ Choose whole grains over refined grains.</li>
+            <li>✅ Stay hydrated by drinking enough water daily.</li>
+            <li>✅ Reduce sugar, salt, and processed foods.</li>
+            <li>✅ Eat healthy fats like nuts, seeds, and olive oil.</li>
+            <li>✅ Maintain portion control to avoid overeating.</li>
+        </ul>
+    </div>
+
+    <!-- Superfoods Section -->
+    <div class="section">
+        <h2>🌟 Superfoods for Better Health</h2>
+        <div class="superfoods">
+            <div class="card">
+                <img src="AVACADO.JPG" alt="Avocado">
+                <h3>🥑 Avocados</h3>
+                <p>Rich in healthy fats and good for heart health.</p>
+            </div>
+            <div class="card">
+                <img src="BERRIES.JPG" alt="Berries">
+                <h3>🍓 Berries</h3>
+                <p>Packed with antioxidants and vitamin C.</p>
+            </div>
+            <div class="card">
+                <img src="BROCCOLI.JPG" alt="Broccoli">
+                <h3>🥦 Broccoli</h3>
+                <p>High in fiber and vitamin K for strong bones.</p>
+            </div>
+            <div class="card">
+                <img src="GREEK YOGURT.jpg" alt="Greek Yogurt">
+                <h3>🍚 Greek Yogurt</h3>
+                <p>Contains protein and probiotics, helps digestive health.</p>
+            </div>
+            <div class="card">
+                <img src="ALMONDS.JPG" alt="Almonds">
+                <h3>🥜 Almonds</h3>
+                <p>Improve brain health and reduce cholesterol.</p>
+            </div>
+            <div class="card">
+                <img src="SALMON.JPG" alt="Salmon">
+                <h3>🐟 Salmon</h3>
+                <p>Rich in Omega-3 for heart and brain function.</p>
+            </div>
+        </div>
+    </div>
+
+    <a href="HEALTHY FOODS.HTML"> 
+    <div id="foods" class="container section">
+        <h2>Healthy Foods & Benefits</h2>
+        <ul>
+            <li><strong>Avocados:</strong> Rich in healthy fats and great for heart health.</li>
+            <li><strong>Spinach:</strong> Packed with iron and vitamins for strong immunity.</li>
+            <li><strong>Blueberries:</strong> High in antioxidants and supports brain health.</li>
+        </ul>
+    </div>
+    </a>
+    <a href="MEAL PLANS.HTML">
+    <div id="plans" class="container section">
+        <h2>Meal Plans</h2>
+        <p><strong>Weight Loss:</strong> High-protein, low-carb diet with veggies.</p>
+        <p><strong>Muscle Gain:</strong> High-calorie, protein-rich foods like chicken, fish, and oats.</p>
+    </div>
+    </a>
+    <a href="GALLERY.HTML">
+    <div id="gallery" class="container section">
+        <h2>Gallery of Healthy Dishes</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/200" alt="Healthy Dish 1">
+            <img src="https://via.placeholder.com/200" alt="Healthy Dish 2">
+            <img src="https://via.placeholder.com/200" alt="Healthy Dish 3">
+        </div>
+    </div>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Healthy Eating Guide | Designed for a Better Lifestyle</p>
+    </footer>
+</body>
+</html>
